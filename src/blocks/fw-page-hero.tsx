@@ -31,9 +31,6 @@ export function FwPageHero({
         <p className="text-foreground/75 mt-6 max-w-2xl text-lg leading-8">
           {intro}
         </p>
-        <p className="text-muted-foreground mt-8 border-l-2 pl-4 text-xs leading-6">
-          {m['fw.artwork.notice']()}
-        </p>
       </div>
     </section>
   );

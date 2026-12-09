@@ -72,9 +72,6 @@ function LeadCard({
         >
           {c.glyph}
         </span>
-        <p className="relative mb-6 max-w-[180px] text-xs leading-6 text-white/60">
-          {m['fw.artwork.notice']()}
-        </p>
       </div>
       <div className="p-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">

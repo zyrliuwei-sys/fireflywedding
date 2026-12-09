@@ -51,9 +51,6 @@ export function FwHero() {
             >
               {m['fw.staff.source']()} ↗
             </a>
-            <p className="mt-10 text-xs leading-6 text-white/60">
-              {m['fw.artwork.notice']()}
-            </p>
           </div>
         </aside>
       </div>

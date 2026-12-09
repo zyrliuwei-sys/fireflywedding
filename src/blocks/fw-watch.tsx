@@ -25,10 +25,10 @@ export function FwWatch({
       <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
         {!full && (
           <Link
-            href="/blog/firefly-wedding-ep-8"
+            href="/schedule"
             className="text-primary font-medium underline underline-offset-4"
           >
-            {m['fw.watch.episode_8_link']()}
+            {m['fw.watch.next_episode_link']()}
           </Link>
         )}
         <a href={OFFICIAL_ONAIR_URL} className="underline underline-offset-4">
