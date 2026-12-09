@@ -11,6 +11,8 @@ export function localizedUrl(path: string, locale: string): string {
   }).href;
 }
 
+const DEFAULT_OG_IMAGE = '/imgs/og-default.png';
+
 /**
  * Standard head for a public page: title, description, Open Graph,
  * canonical + hreflang alternates, and optional JSON-LD.
@@ -31,6 +33,7 @@ export function pageHead({
   jsonLd?: unknown;
 }) {
   const url = localizedUrl(path, locale);
+  image = image ?? DEFAULT_OG_IMAGE;
   return {
     meta: [
       { title },

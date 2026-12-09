@@ -78,6 +78,30 @@ export const READ_LINKS = [
   { id: 'viz', name: 'VIZ Media', url: VIZ_URL },
 ] as const;
 export const NEWS = [
+  {
+    id: 'ep10',
+    date: '2026-12-04',
+    source: 'Official episode synopses',
+    url: 'https://hotaru-anime.com/episodes/?ep=9',
+  },
+  {
+    id: 'marathon',
+    date: '2026-11-19',
+    source: 'Official anime announcement',
+    url: 'https://hotaru-anime.com/news/327/',
+  },
+  {
+    id: 'liveaction',
+    date: '2026-10-10',
+    source: 'Official anime announcement',
+    url: 'https://hotaru-anime.com/news/187/',
+  },
+  {
+    id: 'bd',
+    date: '2026-10-10',
+    source: 'Official anime announcement',
+    url: 'https://hotaru-anime.com/news/189/',
+  },
   { id: 'viz8', date: '2026-10-13', source: 'VIZ Media', url: VIZ_VOL8_URL },
   {
     id: 'ep1',

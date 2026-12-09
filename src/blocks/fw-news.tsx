@@ -3,6 +3,22 @@ import { NEWS } from '@/config/firefly';
 import { m } from '@/paraglide/messages.js';
 
 const TEXT = {
+  ep10: {
+    title: () => m['fw.news.ep10.title'](),
+    summary: () => m['fw.news.ep10.summary'](),
+  },
+  marathon: {
+    title: () => m['fw.news.marathon.title'](),
+    summary: () => m['fw.news.marathon.summary'](),
+  },
+  liveaction: {
+    title: () => m['fw.news.liveaction.title'](),
+    summary: () => m['fw.news.liveaction.summary'](),
+  },
+  bd: {
+    title: () => m['fw.news.bd.title'](),
+    summary: () => m['fw.news.bd.summary'](),
+  },
   viz8: {
     title: () => m['fw.news.viz8.title'](),
     summary: () => m['fw.news.viz8.summary'](),
