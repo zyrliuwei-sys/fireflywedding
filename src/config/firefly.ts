@@ -80,9 +80,9 @@ export const READ_LINKS = [
 export const NEWS = [
   {
     id: 'ep10',
-    date: '2026-12-04',
+    date: '2026-12-11',
     source: 'Official episode synopses',
-    url: 'https://hotaru-anime.com/episodes/?ep=9',
+    url: 'https://hotaru-anime.com/episodes/?ep=10',
   },
   {
     id: 'marathon',
