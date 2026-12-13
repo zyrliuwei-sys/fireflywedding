@@ -1,18 +1,22 @@
 import { createFileRoute } from '@tanstack/react-router';
 
-import { ADSENSE_ADS_TXT_RECORD } from '@/config/adsense';
+import { ADSENSE_ADS_TXT_URL } from '@/config/adsense';
+
+function redirectAdsTxt() {
+  return new Response(null, {
+    status: 302,
+    headers: {
+      Location: ADSENSE_ADS_TXT_URL,
+      'Cache-Control': 'no-cache',
+    },
+  });
+}
 
 export const Route = createFileRoute('/ads.txt')({
   server: {
     handlers: {
-      GET: () => {
-        return new Response(ADSENSE_ADS_TXT_RECORD, {
-          headers: {
-            'Content-Type': 'text/plain; charset=utf-8',
-            'Cache-Control': 'no-cache',
-          },
-        });
-      },
+      GET: redirectAdsTxt,
+      HEAD: redirectAdsTxt,
     },
   },
 });

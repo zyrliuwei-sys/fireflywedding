@@ -542,7 +542,7 @@
     "rendered_visible": true,
     "deployment_version": "b33beb55-c510-4476-93e8-56be5be3d5a9"
   },
-  "latest_deployment_version": "1b17779e-b406-4ce2-9e66-ec686852989a",
+  "latest_deployment_version": "4c38e05b-be5a-4a8d-9654-f136a76ad80b",
   "adsense_head": {
     "checked_at": "2026-11-13",
     "deployment_version": "1b17779e-b406-4ce2-9e66-ec686852989a",
@@ -723,5 +723,28 @@
       "exact_match": true,
       "newline_count": 0
     }
+  },
+  "ads_txt_redirect": {
+    "checked_at": "2026-12-13",
+    "deployment_version": "4c38e05b-be5a-4a8d-9654-f136a76ad80b",
+    "source": "https://fireflywedding.org/ads.txt",
+    "target": "https://adstxt.creatorshouse.ai/23346632110",
+    "requests": [
+      {
+        "method": "GET",
+        "status": 302,
+        "location": "https://adstxt.creatorshouse.ai/23346632110"
+      },
+      {
+        "method": "HEAD",
+        "status": 302,
+        "location": "https://adstxt.creatorshouse.ai/23346632110"
+      }
+    ],
+    "followed_status": 200,
+    "followed_url": "https://adstxt.creatorshouse.ai/23346632110",
+    "redirect_count": 1,
+    "content_type": "text/plain; charset=utf-8",
+    "method": "Live HTTP requests with curl; ordinary Python urllib requests were blocked by the edge."
   }
 }

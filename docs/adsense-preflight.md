@@ -88,3 +88,9 @@ Cloudflare 发布已成功。线上页面、sitemap、已删除媒体与公开�
 全站根路由的 head 声明 `google-adsense-account` meta。既有异步加载组件保留 `async`、`crossorigin="anonymous"` 与指定的 Google 脚本 URL；账户 meta 从该组件移除，避免重复。后台未设置发布商 ID 时使用此次指定的默认值。
 
 `pnpm build`、TypeScript 与安全扫描通过；已发布 Cloudflare 版本 `1b17779e-b406-4ce2-9e66-ec686852989a`。线上逐页源码和浏览器 head 检查记录位于 `production-deployment-verification.json` 的 `adsense_head` 字段。
+
+## 2026-12-13 ads.txt 托管跳转
+
+按站点维护者要求，`/ads.txt` 已改为 HTTP 302 跳转至 `https://adstxt.creatorshouse.ai/23346632110`，GET 与 HEAD 均返回相同 Location，并设置 `Cache-Control: no-cache`。此设置替代先前的本地单行响应；目标文件内容由所指定的托管服务维护。
+
+`pnpm build`、安全工作区扫描及本地 HTTP 验证通过，已发布到 Cloudflare。线上跳转链与部署版本记录在 `production-deployment-verification.json` 的 `ads_txt_redirect` 字段。
